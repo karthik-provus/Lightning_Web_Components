@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/computer/Downloads/Provus/Salesforce_Training/LWC/HelloWorldLWC"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/computer/Downloads/Provus/Salesforce_Training/LWC/HelloWorldLWC"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\computer\\Downloads\\Provus\\Salesforce_Training\\LWC\\HelloWorldLWC\\.eslintrc.json"
+    }
+  }
+}
